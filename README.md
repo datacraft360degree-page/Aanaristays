@@ -1941,7 +1941,7 @@ function checkBirthdayTrigger() {
     // Each GitHub Pages path is a separate portal/security/data boundary.
     const PORTAL_KEY = (() => {
       const path = String(location.pathname || '').replace(/\/+$/, '').toLowerCase();
-      if (path.endsWith('/homestay-booking-portal')) return 'HOMESTAY';
+      if (path.endsWith('/aanaristays')) return 'HOMESTAY';
       if (path.endsWith('/test')) return 'TEST';
       if (path.endsWith('/new')) return 'NEW';
       throw new Error('Unknown portal path. Open this application from its approved GitHub Pages link.');
